@@ -204,3 +204,7 @@ I developed this from August to December 2026 in a separate repo with about 50 c
 ## Privacy
 
 This repo has no real rosters, form answers, or schedules. Every person in the demo and the tests is invented.
+
+## License
+
+[MIT](LICENSE). Other RA teams are welcome to adapt it. The shift types and staffing rules are specific to Seventh College, so those would need to change.
