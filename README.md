@@ -199,6 +199,8 @@ I started in summer 2026 by asking past duty leads how they built the schedule b
 
 After the Fall schedule came out, I asked the current duty leads what would make it better and measured my own draft. It scored everyone's preferences as one total, which hid RAs who got none of their top choices. For the winter, we redesigned the form together, and the tool now helps the RA with the worst result first.
 
+I developed this from August to December 2026 in a separate repo with about 50 commits. That repo is private because its working notes describe individual RAs' scheduling situations. This is a clean copy for the public, so its history starts with one commit.
+
 ## Privacy
 
 This repo has no real rosters, form answers, or schedules. Every person in the demo and the tests is invented.
