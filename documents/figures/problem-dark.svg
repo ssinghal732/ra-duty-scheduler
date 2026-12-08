@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 424" width="880" height="424" role="img" aria-label="Eight RAs rank five weekdays. Friday needs four people and only one RA ranked it first or second, so three people must work a day they did not ask for." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9198a1"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#da3633"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9e6a03"/></marker></defs>
+<rect width="880" height="424" rx="8" fill="#0d1117"/>
+<text x="24" y="34" font-size="19" font-weight="600" fill="#f0f6fc" text-anchor="start">Who takes Friday?</text>
+<text x="24" y="57" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Eight RAs rank the weekdays from 1 (best) to 5. Every evening needs four people. Blue is a first or second choice.</text>
+<text x="140.0" y="98" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="middle">Mon</text>
+<text x="218.0" y="98" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="middle">Tue</text>
+<text x="296.0" y="98" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="middle">Wed</text>
+<text x="374.0" y="98" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="middle">Thu</text>
+<text x="452.0" y="98" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="middle">Fri</text>
+<text x="24" y="126" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Avery</text>
+<rect x="104" y="108" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="140.0" y="125" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="182" y="108" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="218.0" y="125" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="260" y="108" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="296.0" y="125" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="338" y="108" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="374.0" y="125" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="416" y="108" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="125" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">5</text>
+<text x="24" y="154" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Blake</text>
+<rect x="104" y="136" width="72" height="23" rx="4" fill="#4a1518"/>
+<text x="140.0" y="153" font-size="13" font-weight="400" fill="#ff9492" text-anchor="middle">class</text>
+<rect x="182" y="136" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="218.0" y="153" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="260" y="136" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="296.0" y="153" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="338" y="136" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="374.0" y="153" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="416" y="136" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="153" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<text x="24" y="182" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Casey</text>
+<rect x="104" y="164" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="140.0" y="181" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="182" y="164" width="72" height="23" rx="4" fill="#4a1518"/>
+<text x="218.0" y="181" font-size="13" font-weight="400" fill="#ff9492" text-anchor="middle">class</text>
+<rect x="260" y="164" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="296.0" y="181" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="338" y="164" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="374.0" y="181" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="416" y="164" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="181" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<text x="24" y="210" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Devon</text>
+<rect x="104" y="192" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="140.0" y="209" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="182" y="192" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="218.0" y="209" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="260" y="192" width="72" height="23" rx="4" fill="#4a1518"/>
+<text x="296.0" y="209" font-size="13" font-weight="400" fill="#ff9492" text-anchor="middle">class</text>
+<rect x="338" y="192" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="374.0" y="209" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="416" y="192" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="452.0" y="209" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<text x="24" y="238" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Emery</text>
+<rect x="104" y="220" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="140.0" y="237" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="182" y="220" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="218.0" y="237" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="260" y="220" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="296.0" y="237" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="338" y="220" width="72" height="23" rx="4" fill="#4a1518"/>
+<text x="374.0" y="237" font-size="13" font-weight="400" fill="#ff9492" text-anchor="middle">class</text>
+<rect x="416" y="220" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="237" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<text x="24" y="266" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Finley</text>
+<rect x="104" y="248" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="140.0" y="265" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="182" y="248" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="218.0" y="265" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="260" y="248" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="296.0" y="265" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="338" y="248" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="374.0" y="265" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="416" y="248" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="265" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">5</text>
+<text x="24" y="294" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Gray</text>
+<rect x="104" y="276" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="140.0" y="293" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">5</text>
+<rect x="182" y="276" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="218.0" y="293" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="260" y="276" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="296.0" y="293" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="338" y="276" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="374.0" y="293" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="416" y="276" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="452.0" y="293" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<text x="24" y="322" font-size="14" font-weight="400" fill="#f0f6fc" text-anchor="start">Harper</text>
+<rect x="104" y="304" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="140.0" y="321" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">2</text>
+<rect x="182" y="304" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="218.0" y="321" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">4</text>
+<rect x="260" y="304" width="72" height="23" rx="4" fill="#151b23"/>
+<text x="296.0" y="321" font-size="14" font-weight="400" fill="#9198a1" text-anchor="middle">3</text>
+<rect x="338" y="304" width="72" height="23" rx="4" fill="#15324d"/>
+<text x="374.0" y="321" font-size="14" font-weight="700" fill="#79b8f2" text-anchor="middle">1</text>
+<rect x="416" y="304" width="72" height="23" rx="4" fill="#4a1518"/>
+<text x="452.0" y="321" font-size="13" font-weight="400" fill="#ff9492" text-anchor="middle">class</text>
+<path d="M24 340H488" fill="none" stroke="#3d444d" stroke-width="1.2"/>
+<text x="24" y="364" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">1st or 2nd</text>
+<text x="24" y="388" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Needed</text>
+<text x="140.0" y="364" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="140.0" y="388" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="218.0" y="364" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">3</text>
+<text x="218.0" y="388" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="296.0" y="364" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="296.0" y="388" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="374.0" y="364" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="374.0" y="388" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<text x="452.0" y="364" font-size="15" font-weight="700" fill="#ff9492" text-anchor="middle">1</text>
+<text x="452.0" y="388" font-size="15" font-weight="500" fill="#f0f6fc" text-anchor="middle">4</text>
+<rect x="413" y="79" width="78" height="319" rx="6" fill="none" stroke="#da3633" stroke-width="1.8"/>
+<text x="532" y="98" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">And at the same time</text>
+<rect x="532" y="114" width="3" height="36" rx="1" fill="#79b8f2"/>
+<text x="546" y="128" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Fair counts</text>
+<text x="546" y="147" font-size="13.5" font-weight="400" fill="#9198a1" text-anchor="start">New RAs work the most, lead RAs about half.</text>
+<rect x="532" y="163" width="3" height="36" rx="1" fill="#79b8f2"/>
+<text x="546" y="177" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Weekends too</text>
+<text x="546" y="196" font-size="13.5" font-weight="400" fill="#9198a1" text-anchor="start">Three shifts a day, ranked the same way.</text>
+<rect x="532" y="212" width="3" height="36" rx="1" fill="#79b8f2"/>
+<text x="546" y="226" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">No back-to-back</text>
+<text x="546" y="245" font-size="13.5" font-weight="400" fill="#9198a1" text-anchor="start">Not two weekend shifts in a row.</text>
+<rect x="532" y="261" width="3" height="36" rx="1" fill="#79b8f2"/>
+<text x="546" y="275" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Training weeks</text>
+<text x="546" y="294" font-size="13.5" font-weight="400" fill="#9198a1" text-anchor="start">New RAs work beside experienced RAs.</text>
+<rect x="532" y="310" width="3" height="36" rx="1" fill="#79b8f2"/>
+<text x="546" y="324" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Spread out</text>
+<text x="546" y="343" font-size="13.5" font-weight="400" fill="#9198a1" text-anchor="start">Not all of your shifts in one month.</text>
+<rect x="532" y="363" width="324" height="38" rx="6" fill="#151b23"/>
+<text x="546" y="387" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Real quarter: 43 RAs, about 400 seats.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-label="RAs fill out a form. Duty leads supply the blank schedule and roster. The tool reads and checks the form, and stops if something is missing. Otherwise it picks people, assigns desks, re-checks the rules, and writes a draft spreadsheet. Duty leads review, edit, and publish it." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d1242f"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9a441"/></marker></defs>
+<rect width="960" height="432" rx="8" fill="#ffffff"/>
+<rect x="12" y="16" width="936" height="92" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="28" y="42" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start">RAs</text>
+<rect x="12" y="116" width="936" height="136" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="28" y="142" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start">Duty leads</text>
+<rect x="12" y="260" width="936" height="156" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="28" y="286" font-size="15" font-weight="600" fill="#1f2328" text-anchor="start">The tool</text>
+<rect x="136" y="34" width="148" height="56" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="210.0" y="58.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Fill out the</text>
+<text x="210.0" y="76.0" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">availability form</text>
+<rect x="136" y="156" width="148" height="60" rx="6" fill="#fff1d6" stroke="#d9a441" stroke-width="1.4"/>
+<text x="210.0" y="182.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">Blank schedule,</text>
+<text x="210.0" y="200.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">roster, and dates</text>
+<rect x="332" y="156" width="148" height="60" rx="6" fill="#fff1d6" stroke="#d9a441" stroke-width="1.4"/>
+<text x="406.0" y="182.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">Follow up with</text>
+<text x="406.0" y="200.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">the people listed</text>
+<rect x="791" y="156" width="148" height="60" rx="6" fill="#fff1d6" stroke="#d9a441" stroke-width="1.4"/>
+<text x="865.0" y="182.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">Review, edit,</text>
+<text x="865.0" y="200.0" font-size="14" font-weight="600" fill="#8a4b00" text-anchor="middle">and publish</text>
+<rect x="136" y="312" width="130" height="78" rx="6" fill="#dbe8f5" stroke="#1f4e79" stroke-width="1.4"/>
+<text x="201.0" y="338.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">Read and check</text>
+<text x="201.0" y="356.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">the form</text>
+<text x="201.0" y="375.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">parse_form.py</text>
+<text x="138" y="302" font-size="14" font-weight="700" fill="#1f4e79" text-anchor="start">1</text>
+<rect x="302" y="312" width="130" height="78" rx="6" fill="#dbe8f5" stroke="#1f4e79" stroke-width="1.4"/>
+<text x="367.0" y="338.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">Pick who</text>
+<text x="367.0" y="356.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">works</text>
+<text x="367.0" y="375.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">solver.py</text>
+<text x="304" y="302" font-size="14" font-weight="700" fill="#1f4e79" text-anchor="start">2</text>
+<rect x="468" y="312" width="130" height="78" rx="6" fill="#dbe8f5" stroke="#1f4e79" stroke-width="1.4"/>
+<text x="533.0" y="338.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">Assign desks</text>
+<text x="533.0" y="356.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">and rounds</text>
+<text x="533.0" y="375.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">roles.py</text>
+<text x="470" y="302" font-size="14" font-weight="700" fill="#1f4e79" text-anchor="start">3</text>
+<rect x="634" y="312" width="130" height="78" rx="6" fill="#dbe8f5" stroke="#1f4e79" stroke-width="1.4"/>
+<text x="699.0" y="338.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">Re-check</text>
+<text x="699.0" y="356.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">every rule</text>
+<text x="699.0" y="375.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">validate.py</text>
+<text x="636" y="302" font-size="14" font-weight="700" fill="#1f4e79" text-anchor="start">4</text>
+<rect x="800" y="312" width="130" height="78" rx="6" fill="#dbe8f5" stroke="#1f4e79" stroke-width="1.4"/>
+<text x="865.0" y="338.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">Write the</text>
+<text x="865.0" y="356.0" font-size="14" font-weight="600" fill="#1f4e79" text-anchor="middle">spreadsheet</text>
+<text x="865.0" y="375.0" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="middle">export.py</text>
+<text x="802" y="302" font-size="14" font-weight="700" fill="#1f4e79" text-anchor="start">5</text>
+<path d="M268 351H299" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M434 351H465" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M600 351H631" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M766 351H797" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M210 216V308" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M136 62H119V351H133" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M246 312V278H406V220" fill="none" stroke="#d1242f" stroke-width="1.8" marker-end="url(#r)"/>
+<text x="416" y="247" font-size="13.5" font-weight="600" fill="#a40e26" text-anchor="start">STOP: missing or unclear answers</text>
+<path d="M406 156V62H288" fill="none" stroke="#d9a441" stroke-width="1.6" marker-end="url(#m)"/>
+<text x="416" y="66" font-size="13.5" font-weight="600" fill="#8a4b00" text-anchor="start">resubmit</text>
+<path d="M865 312V220" fill="none" stroke="#59636e" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="855" y="284" font-size="13.5" font-weight="600" fill="#59636e" text-anchor="end">draft</text>
+</svg>
